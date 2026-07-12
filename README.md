@@ -71,4 +71,4 @@ This project explores:
 
 ## Author
 
-Developed by **Kamate Ntuyenabo** as a full-stack project.
+Developed by **Kamate Ntuyenabo from Kamate Group Ltd [kamategroup.online]** as a full-stack project.
